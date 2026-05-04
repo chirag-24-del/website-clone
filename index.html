@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLP | Meticulous Business Plans</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><span class="logo-text">mlp</span></a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="#industries" class="nav-link">Industries</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button onclick="window.location.href='contact.html'" class="btn-primary">
+                    Get a Consultation
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Business Plans for <span class="highlight">Investors</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Tailored, professional business plans for SBA loans, startups, and growth-stage companies.
+                </p>
+                <div class="hero-buttons">
+                    <button onclick="window.location.href='contact.html'" class="btn-primary btn-large">
+                        Start your Plan
+                    </button>
+                    <button onclick="document.getElementById('services').scrollIntoView({ behavior: 'smooth' })" class="btn-secondary btn-large">
+                        Learn More
+                    </button>
+                </div>
+                <div class="trust-badges">
+                    <div class="badge">✅ SBA Approved</div>
+                    <div class="badge">✅ 150+ Funded</div>
+                    <div class="badge">✅ 4.98/5 Rating</div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <img src="https://picsum.photos/id/1015/600/520" alt="Team analyzing business charts" class="hero-img">
+                <div class="floating-card">
+                    <div class="stat">
+                        <span class="stat-number">$42M</span>
+                        <span class="stat-label">Raised</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SERVICES -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p class="section-subtitle">End-to-end support from idea to funding</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Pre-Planning</h3>
+                    <p>Market research, competitor analysis, and opportunity validation.</p>
+                    <a href="services.html" class="card-link">Learn More →</a>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Planning</h3>
+                    <p>Comprehensive business plan development with financial projections.</p>
+                    <a href="services.html" class="card-link">Learn More →</a>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Post-Planning</h3>
+                    <p>Implementation support, pitch deck refinement, and ongoing advisory.</p>
+                    <a href="services.html" class="card-link">Learn More →</a>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Investor Pitch</h3>
+                    <p>Compelling pitch decks and presentation coaching for investors.</p>
+                    <a href="services.html" class="card-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section id="industries" class="section industries-section">
+        <div class="container">
+            <div class="industries-wrapper">
+                <div class="industries-left">
+                    <h2>Industries We Serve</h2>
+                    <p>We understand the unique challenges and opportunities across multiple sectors.</p>
+                    <button onclick="window.location.href='services.html'" class="btn-primary">See All Industries</button>
+                </div>
+                
+                <div class="industries-grid">
+                    <div class="industry-item">Fintech</div>
+                    <div class="industry-item">Real Estate</div>
+                    <div class="industry-item">Healthcare</div>
+                    <div class="industry-item">Hospitality</div>
+                    <div class="industry-item">Fashion &amp; Retail</div>
+                    <div class="industry-item">Entertainment</div>
+                    <div class="industry-item">Food Tech</div>
+                    <div class="industry-item">Agritech</div>
+                    <div class="industry-item">EdTech</div>
+                    <div class="industry-item">Automotive</div>
+                    <div class="industry-item">Clean Energy</div>
+                    <div class="industry-item">Consumer Goods</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS / OFFERINGS -->
+    <section class="section products-section">
+        <div class="container">
+            <div class="section-header light">
+                <h2>Our Products</h2>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <div>
+                        <h4>Market Research &amp; Analysis</h4>
+                        <p>In-depth industry and competitor insights</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <i class="fas fa-file-signature"></i>
+                    <div>
+                        <h4>Business Plans</h4>
+                        <p>Investor-ready, bank-approved documents</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <i class="fas fa-calculator"></i>
+                    <div>
+                        <h4>Financial Projections</h4>
+                        <p>5-year detailed financial models</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <i class="fas fa-rocket"></i>
+                    <div>
+                        <h4>Investment Pitch Decks</h4>
+                        <p>Visually compelling investor presentations</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <i class="fas fa-clipboard-list"></i>
+                    <div>
+                        <h4>Detailed Project Reports</h4>
+                        <p>For loans and government schemes</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <i class="fas fa-chart-pie"></i>
+                    <div>
+                        <h4>Business Modelling</h4>
+                        <p>Custom revenue and cost models</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>About Meticulous Business Plans</h2>
+                    <p>We are a team of seasoned financial consultants, ex-bankers, and strategy experts dedicated to turning entrepreneurial visions into fundable realities.</p>
+                    <p>With over 150 successful funding cases across 12 countries, we specialize in creating documents that not only meet requirements but actually win capital.</p>
+                    <button onclick="window.location.href='contact.html'" class="btn-primary">Meet Our Team</button>
+                </div>
+                <div class="about-image">
+                    <img src="https://picsum.photos/id/201/580/420" alt="Team meeting" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST NEWS -->
+    <section class="section news-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Insights</h2>
+            </div>
+            
+            <div class="news-grid">
+                <div class="news-card">
+                    <img src="https://picsum.photos/id/1016/400/240" alt="Indonesia opportunities">
+                    <div class="news-content">
+                        <span class="news-date">April 28, 2026</span>
+                        <h3>INDONESIA – Business Opportunities in Green Energy</h3>
+                        <p>Exploring the booming renewable sector and government incentives for foreign investors.</p>
+                        <a href="blog.html" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <img src="https://picsum.photos/id/133/400/240" alt="SBA loan tips">
+                    <div class="news-content">
+                        <span class="news-date">April 15, 2026</span>
+                        <h3>Top 7 Mistakes to Avoid in SBA Loan Applications</h3>
+                        <p>Common pitfalls that get applications rejected and how to fix them.</p>
+                        <a href="blog.html" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <img src="https://picsum.photos/id/180/400/240" alt="AI in business planning">
+                    <div class="news-content">
+                        <span class="news-date">April 8, 2026</span>
+                        <h3>How AI is Transforming Business Planning in 2026</h3>
+                        <p>Tools and techniques every founder should know.</p>
+                        <a href="blog.html" class="read-more">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to turn your idea into reality?</h2>
+                <p>Get a professional business plan in as little as 7 days.</p>
+                <button onclick="window.location.href='contact.html'" class="btn-primary btn-large">Start Your Project Today</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1 -->
+                <div class="footer-col">
+                    <div class="logo">
+                        <span class="logo-text">mlp</span>
+                    </div>
+                    <p class="footer-desc">Meticulous Business Plans</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2 -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="services.html">Services</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="#industries">Industries</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+                
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Our Process</a>
+                    <a href="#">Success Stories</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <!-- Col 4 -->
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Get funding tips and industry insights.</p>
+                    <div class="newsletter-form">
+                        <input type="email" id="newsletter-email" placeholder="your@email.com">
+                        <button onclick="subscribeNewsletter()">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Meticulous Business Plans. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

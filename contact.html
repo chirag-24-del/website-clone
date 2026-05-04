@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Meticulous Business Plans</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar same -->
+    <!-- Navbar (same as index) -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><span class="logo-text">mlp</span></a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="index.html#industries" class="nav-link">Industries</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button onclick="window.location.href='contact.html'" class="btn-primary">Get a Consultation</button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding:140px 0 100px; background: linear-gradient(135deg, #0D2B45, #1a3f5c); color:white;">
+        <div class="container" style="text-align:center;">
+            <h1>Get In Touch</h1>
+            <p style="font-size:1.4rem;">Start your journey toward successful funding today.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; max-width:1100px; margin:auto;">
+                <!-- Contact Form -->
+                <div>
+                    <h2>Send us a message</h2>
+                    <form id="contactForm" style="margin-top:2rem;">
+                        <input type="text" placeholder="Your Name" required style="width:100%; padding:14px; margin-bottom:1rem; border-radius:8px; border:1px solid #ddd;">
+                        <input type="email" placeholder="Email Address" required style="width:100%; padding:14px; margin-bottom:1rem; border-radius:8px; border:1px solid #ddd;">
+                        <input type="tel" placeholder="Phone Number" style="width:100%; padding:14px; margin-bottom:1rem; border-radius:8px; border:1px solid #ddd;">
+                        <textarea placeholder="Tell us about your project..." rows="6" style="width:100%; padding:14px; margin-bottom:1.5rem; border-radius:8px; border:1px solid #ddd;"></textarea>
+                        <button type="submit" class="btn-primary" style="width:100%; padding:16px;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2>Contact Information</h2>
+                    <div style="margin-top:2rem; line-height:2.4;">
+                        <p><strong>Email:</strong> hello@mlpbusiness.com</p>
+                        <p><strong>Phone:</strong> +91 98765 43210</p>
+                        <p><strong>Address:</strong> Gurugram, Haryana, India</p>
+                    </div>
+                    <div style="margin-top:3rem;">
+                        <h3>Office Hours</h3>
+                        <p>Monday – Friday: 9:00 AM – 7:00 PM IST</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer same -->
+    <footer class="footer"> ... </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Thank you! Your message has been received. We'll get back to you within 24 hours.");
+            this.reset();
+        });
+    </script>
+</body>
+</html>
